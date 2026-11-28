@@ -1,5 +1,5 @@
 
-<h1 align="center">⭐ sr. vagas – bot de divulgação de oportunidade</h1>
+<h1 align="center">⭐ sr. vagas – bot de divulgação de oportunidades</h1>
 
 <p align="center">
   <img src="assets/sr-vagas.png" alt="mascote do sr. vagas programando" width="350">
